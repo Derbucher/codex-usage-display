@@ -1,0 +1,21 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Local overlay state and diagnostics
+display-settings.json
+usage.json
+rpc-debug.log
+
+# Published artifacts
+artifacts/
+publish/
+*.zip
+
+# Personal Codex/runtime files
+.codex-remote-attachments/
+auth.json
+*.log

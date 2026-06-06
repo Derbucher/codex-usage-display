@@ -1,0 +1,23 @@
+{
+  "name": "codex-usage-display",
+  "version": "0.1.0",
+  "description": "Toggle a compact floating Codex usage display.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Codex Usage Display",
+    "shortDescription": "Shows or hides a floating usage badge.",
+    "longDescription": "Codex Usage Display adds a small draggable Windows overlay for usage status and a skill command that toggles it.",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "brandColor": "#6FEBD3",
+    "defaultPrompt": [
+      "Toggle the Codex usage display."
+    ]
+  }
+}
